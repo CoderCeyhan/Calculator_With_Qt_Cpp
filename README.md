@@ -1,3 +1,4 @@
+<img width="403" height="631" alt="Ekran görüntüsü 2026-07-15 171421" src="https://github.com/user-attachments/assets/7ff30383-0dbf-4024-a468-162cc2b6c778" />
 # Qt & C++ Temel Hesap Makinesi
 
 Qt Framework ve C++ kullanılarak geliştirilmiş, modern ve kullanıcı dostu arayüze sahip temel bir hesap makinesi uygulaması. Bu proje, hem fare ile görsel butonlar üzerinden hem de klavyeden aktif bir şekilde kullanılmak üzere tasarlanmıştır.
